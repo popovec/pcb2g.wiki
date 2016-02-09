@@ -1,0 +1,3 @@
+Welcome to the pcb2g wiki!
+
+PCB2G is converter from scanned image of PCB into G code. G code is then used in linuxcnc softrare to route isolation lines on pcb board.
